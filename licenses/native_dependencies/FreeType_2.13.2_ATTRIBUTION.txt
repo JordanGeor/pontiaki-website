@@ -1,0 +1,11 @@
+﻿Pontiaki uses FreeType 2.13.2 through SDL2_ttf 2.22.0.
+
+Portions of this software are copyright (C) 2023
+The FreeType Project (www.freetype.org).
+All rights reserved.
+
+This software is based in part on the work of the FreeType Team.
+
+FreeType is distributed under the FreeType Project License (FTL).
+
+https://www.freetype.org/
