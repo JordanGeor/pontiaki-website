@@ -1,0 +1,12 @@
+﻿SQLite 3.50.4
+Public Domain Notice
+
+SQLite is dedicated to the public domain.
+The SQLite authors disclaim copyright interest
+in the SQLite source code.
+
+Official copyright and licensing information:
+https://www.sqlite.org/copyright.html
+
+Official project website:
+https://www.sqlite.org/

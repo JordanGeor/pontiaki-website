@@ -1,0 +1,38 @@
+﻿Pontiaki - libtess2 Attribution
+
+Component:
+libtess2 bundled with Kivy 2.3.1.
+
+License:
+SGI Free Software License B, Version 2.0
+September 18, 2008.
+
+Copyright holder:
+Silicon Graphics, Inc.
+
+Additional author attribution:
+Mikko Mononen, July 2009.
+
+Source:
+https://github.com/kivy/kivy/tree/2.3.1/kivy/lib/libtess2
+
+Full license text:
+KIVY_2.3.1_LIBTESS2_LICENSE.txt
+
+Verification date: 2026-12-04
+
+All 15 C and header source files were reviewed
+for copyright and author notices.
+
+The original copyright notice contains an
+unspecified first-publication date placeholder.
+No unverified copyright dates have been added.
+
+The original upstream license is preserved
+without modification.
+
+APK evidence:
+kivy/graphics/tesselator.so
+
+No modifications to libtess2 were made
+by the Pontiaki developer.

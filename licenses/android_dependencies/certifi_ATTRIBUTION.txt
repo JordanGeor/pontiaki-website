@@ -1,0 +1,52 @@
+﻿Pontiaki - certifi Attribution and Source Code Notice
+
+Component:
+certifi
+
+Version:
+2026.11.20
+
+License:
+Mozilla Public License, Version 2.0 (MPL-2.0)
+
+Official license:
+https://www.mozilla.org/MPL/2.0/
+
+Full license text:
+certifi_MPL_2.0_LICENSE.txt
+
+Upstream project:
+https://github.com/certifi/python-certifi
+
+Package release:
+https://pypi.org/project/certifi/2026.11.20/
+
+Source code archive:
+certifi-2026.11.20.tar.gz
+
+Official source download:
+https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz
+
+Pontiaki source code mirror:
+https://jordangeor.github.io/pontiaki-website/third-party-source/certifi-2026.11.20.tar.gz
+
+Source archive SHA256:
+af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e
+
+Verification date:
+2026-12-06
+
+The source archive SHA256 was verified against PyPI.
+
+The packaged certifi version and cacert.pem file
+were checked against the signed Pontiaki AAB.
+
+The packaged cacert.pem is identical to the
+certificate bundle in the source archive.
+
+No intentional modifications to certifi were made
+by the Pontiaki developer.
+
+The MPL-2.0 license applies to the covered
+third-party software, not to the entire Pontiaki
+application.

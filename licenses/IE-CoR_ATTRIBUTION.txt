@@ -1,0 +1,46 @@
+﻿Pontiaki - Vocabulary Attribution
+
+Dataset:
+Indo-European Cognate Relationships (IE-CoR)
+
+Original source:
+Heggarty, Paul & Anderson, Cormac & Scarborough,
+Matthew. 2024. Indo-European Cognate Relationships
+database (IE-CoR version 1.2).
+Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Dataset version used:
+IE-CoR v1.2
+
+Repository:
+https://github.com/lexibank/iecor/tree/v1.2
+
+Dataset website:
+https://iecor.clld.org
+
+Pontic Greek contributor:
+Nikos Liosis
+
+License:
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Modifications by Pontiaki:
+- Selection of 158 Pontic Greek vocabulary entries.
+- Adaptation of selected spelling variants.
+- Translation of meanings into Modern Greek.
+- Organization into educational units and lessons.
+- Creation of educational exercises and pronunciation audio.
+
+Pontiaki is an independent educational application.
+No endorsement by the original dataset creators is implied.
+
+Dataset release date:
+12 August 2024
+
+Dataset DOI:
+https://doi.org/10.5281/zenodo.13304537
+
+Related scientific publication:
+https://doi.org/10.1038/s41597-025-05445-3
+

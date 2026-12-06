@@ -1,0 +1,41 @@
+﻿Pontiaki - Bundled Roboto Fonts Attribution
+
+Source:
+Kivy 2.3.1 bundled font assets.
+
+Roboto:
+Copyright 2011 Google Inc. All Rights Reserved.
+
+Included files:
+- Roboto-Bold.ttf
+  Version 2.001150; 2014
+- Roboto-BoldItalic.ttf
+  Version 2.001150; 2014
+- Roboto-Italic.ttf
+  Version 2.001101; 2014
+- Roboto-Regular.ttf
+  Version 2.001101; 2014
+
+Roboto Mono:
+Copyright 2015 Google Inc. All Rights Reserved.
+
+Included file:
+- RobotoMono-Regular.ttf
+  Version 2.000985; 2015; ttfautohint (v1.3)
+
+License:
+Apache License, Version 2.0
+
+https://www.apache.org/licenses/LICENSE-2.0
+
+Full license text:
+Roboto_APACHE_2.0_LICENSE.txt
+
+Verification date: 2026-12-04
+
+Copyright notices, versions and license information
+were extracted directly from the font metadata
+in the debug APK built from commit d92329b.
+
+No modifications to these fonts were made
+by the Pontiaki developer.

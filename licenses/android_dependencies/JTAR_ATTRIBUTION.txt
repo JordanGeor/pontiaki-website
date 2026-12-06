@@ -1,0 +1,50 @@
+﻿Pontiaki - JTar Attribution
+
+Component:
+JTar (org.kamranzafar.jtar)
+
+Copyright 2012 Kamran Zafar
+
+License:
+Apache License, Version 2.0
+
+License URL:
+https://www.apache.org/licenses/LICENSE-2.0
+
+Full license text:
+JTAR_APACHE_2.0_LICENSE.txt
+
+Distribution:
+Bundled as Java source code through python-for-android.
+
+Source repository:
+https://github.com/kivy/python-for-android
+
+Verified python-for-android commit:
+58d21141f17c889bf8585f5665921d72028f8831
+
+Source directory:
+https://github.com/kivy/python-for-android/tree/58d21141f17c889bf8585f5665921d72028f8831/pythonforandroid/bootstraps/common/build/src/main/java/org/kamranzafar/jtar
+
+Verified source files:
+- Octal.java
+- TarConstants.java
+- TarEntry.java
+- TarHeader.java
+- TarInputStream.java
+- TarOutputStream.java
+- TarUtils.java
+
+Verification date:
+2026-12-06
+
+All seven source files at the specified commit
+were verified to contain the copyright notice
+and Apache License 2.0 reference.
+
+No intentional modifications to JTar were made
+by the Pontiaki developer.
+
+The standalone JTar version number has not been
+independently established. The verified source
+is identified by the python-for-android commit.
